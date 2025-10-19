@@ -1,6 +1,6 @@
 import { type FC } from 'hono/jsx';
 import { Layout } from './layout';
-import { Output } from './client';
+import { Output } from './output';
 
 export const Page: FC = () => {
   return (
